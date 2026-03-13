@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =====================================================
+    EcoFoodie – Home Page (index.html)
+    Local Organic Farmers Marketplace – North West London
+  ===================================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EcoFoodie connects North West London residents with local organic farmers. Fresh, seasonal produce delivered from farm to fork." />
+  <meta name="keywords" content="organic, local food, farmers market, North West London, sustainable eating, EcoFoodie" />
+  <meta name="author" content="EcoFoodie" />
+  <title>EcoFoodie – Fresh from Local Farms | North West London</title>
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="EcoFoodie – Fresh from Local Farms" />
+  <meta property="og:description" content="Support local farmers and eat sustainably in North West London." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <!-- Logo -->
+        <a href="index.html" class="nav-logo" aria-label="EcoFoodie Home">
+          <div class="logo-icon" aria-hidden="true">🌿</div>
+          <span class="logo-text">Eco<span>Foodie</span></span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav-links" id="navLinks" role="list">
+          <li><a href="index.html"             class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="pages/about.html"       class="nav-link">About</a></li>
+          <li><a href="pages/farmers.html"     class="nav-link">Meet the Farmers</a></li>
+          <li><a href="pages/shop.html"        class="nav-link">Seasonal Shop</a></li>
+          <li><a href="pages/impact.html"      class="nav-link">Impact Tracker</a></li>
+          <li><a href="pages/contact.html"     class="nav-link">Contact</a></li>
+          <li class="nav-cta">
+            <a href="pages/shop.html" class="btn btn-primary btn-sm">🛒 Start Shopping</a>
+          </li>
+        </ul>
+
+        <!-- Hamburger button (mobile) -->
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══════════ MAIN CONTENT ══════════ -->
+  <main class="page-content">
+
+    <!-- ── 1. HERO SECTION ── -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero-bg" id="heroBg" role="img" aria-label="Organic farm fields at golden hour"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">North West London's #1 Farm-to-Fork Platform</div>
+          <h1>Fresh Food,<br /><em>Straight from the Farm</em></h1>
+          <p class="hero-desc">
+            Connect directly with local organic farmers across North West London.
+            Shop seasonal produce, reduce your carbon footprint, and support the
+            community — all in one place.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/shop.html" class="btn btn-primary btn-lg">🛒 Start Shopping</a>
+            <a href="pages/farmers.html" class="btn btn-cream btn-lg">Meet the Farmers</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero stats -->
+      <div class="hero-stats" aria-label="Platform statistics">
+        <div class="container">
+          <div class="hero-stat">
+            <span class="stat-num counter" data-target="47" data-suffix="+">0</span>
+            <span class="stat-label">Local Farms</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num counter" data-target="12350" data-suffix="+">0</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num counter" data-target="58" data-suffix="t">0</span>
+            <span class="stat-label">CO₂ Saved</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num counter" data-target="200" data-suffix="+">0</span>
+            <span class="stat-label">Seasonal Products</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">Scroll</div>
+    </section>
+
+    <!-- ── 2. FEATURES STRIP ── -->
+    <section class="features-strip" aria-label="Key features">
+      <div class="container">
+        <div class="feature-item reveal">
+          <div class="feature-icon" aria-hidden="true">🌱</div>
+          <div class="feature-text">
+            <h4>100% Organic</h4>
+            <p>Certified organic produce every time</p>
+          </div>
+        </div>
+        <div class="feature-item reveal delay-1">
+          <div class="feature-icon" aria-hidden="true">📍</div>
+          <div class="feature-text">
+            <h4>Hyper-Local</h4>
+            <p>Farms within 30 miles of your door</p>
+          </div>
+        </div>
+        <div class="feature-item reveal delay-2">
+          <div class="feature-icon" aria-hidden="true">🌍</div>
+          <div class="feature-text">
+            <h4>Carbon-Smart</h4>
+            <p>Up to 93% less CO₂ vs supermarkets</p>
+          </div>
+        </div>
+        <div class="feature-item reveal delay-3">
+          <div class="feature-icon" aria-hidden="true">🤝</div>
+          <div class="feature-text">
+            <h4>Fair to Farmers</h4>
+            <p>Farmers earn 80%+ of every sale</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 3. ABOUT INTRO ── -->
+    <section class="about-intro section-pad" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="about-intro-grid">
+          <div class="about-intro-img reveal">
+            <img src="assets/images/vegetables.png" alt="Fresh organic vegetables from local North West London farms" loading="lazy" />
+            <div class="img-badge">
+              <span class="badge-num">2019</span>
+              <span class="badge-text">Founded in NW London</span>
+            </div>
+          </div>
+          <div class="about-intro-text">
+            <span class="section-label">Our Mission</span>
+            <h2 class="section-title" id="aboutHeading">Reconnecting People<br />with Their Food</h2>
+            <p style="color: var(--text-mid); line-height: 1.8; margin-bottom: var(--space-lg);">
+              EcoFoodie was born from a simple idea: your food shouldn't travel 500 miles before
+              reaching your plate. In North West London, we're building a direct bridge between
+              the incredible organic farmers on our doorstep and the community that needs their produce.
+            </p>
+            <div class="values-list">
+              <div class="value-item reveal">
+                <span class="value-emoji" aria-hidden="true">🥕</span>
+                <div class="value-text">
+                  <h4>Seasonal & Fresh</h4>
+                  <p>Only what's in season, so you get peak nutrition and flavour.</p>
+                </div>
+              </div>
+              <div class="value-item reveal delay-1">
+                <span class="value-emoji" aria-hidden="true">♻️</span>
+                <div class="value-text">
+                  <h4>Zero-Waste Packaging</h4>
+                  <p>Biodegradable and returnable packaging across all deliveries.</p>
+                </div>
+              </div>
+              <div class="value-item reveal delay-2">
+                <span class="value-emoji" aria-hidden="true">💷</span>
+                <div class="value-text">
+                  <h4>Fair Pay for Farmers</h4>
+                  <p>We take zero commission — farmers set their own prices.</p>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top: var(--space-xl);">
+              <a href="pages/about.html" class="btn btn-outline">Learn Our Story →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 4. FEATURED PRODUCTS ── -->
+    <section class="featured-products section-pad" aria-labelledby="productsHeading">
+      <div class="container">
+        <div class="products-header">
+          <div>
+            <span class="section-label">What's in Season</span>
+            <h2 class="section-title" id="productsHeading">This Week's Picks</h2>
+          </div>
+          <a href="pages/shop.html" class="btn btn-outline">View All Products →</a>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="grid-4">
+          <!-- Card 1 -->
+          <article class="product-card reveal" aria-label="Heirloom Tomatoes">
+            <div class="product-card-img">
+              <div class="product-badge"><span class="badge badge-green">Seasonal</span></div>
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#ffe0cc,#ffb89a);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🍅</div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-farm">Green Acre Farm, Harrow</div>
+              <h3 class="product-name">Heirloom Tomatoes</h3>
+              <div class="product-footer">
+                <div class="product-price">£2.80 <span>/ 500g</span></div>
+                <button class="add-to-cart" aria-label="Add Heirloom Tomatoes to basket" onclick="this.textContent='✓'">+</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card reveal delay-1" aria-label="Organic Kale">
+            <div class="product-card-img">
+              <div class="product-badge"><span class="badge badge-green">Organic</span></div>
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#c8f0c0,#9cdd92);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🥬</div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-farm">Hillside Organics, Barnet</div>
+              <h3 class="product-name">Organic Kale Bunch</h3>
+              <div class="product-footer">
+                <div class="product-price">£1.95 <span>/ bunch</span></div>
+                <button class="add-to-cart" aria-label="Add Kale to basket" onclick="this.textContent='✓'">+</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card reveal delay-2" aria-label="Full-Fat Whole Milk">
+            <div class="product-card-img">
+              <div class="product-badge"><span class="badge badge-earth">Dairy</span></div>
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#f0f8ff,#d0eaf8);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🥛</div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-farm">Cressida Dairy, Watford</div>
+              <h3 class="product-name">Full-Fat Whole Milk</h3>
+              <div class="product-footer">
+                <div class="product-price">£1.30 <span>/ litre</span></div>
+                <button class="add-to-cart" aria-label="Add Milk to basket" onclick="this.textContent='✓'">+</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card reveal delay-3" aria-label="Free-Range Eggs">
+            <div class="product-card-img">
+              <div class="product-badge"><span class="badge badge-gold">Free Range</span></div>
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#fff9e0,#ffedb0);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🥚</div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-farm">Happy Hen Farm, Uxbridge</div>
+              <h3 class="product-name">Free-Range Eggs</h3>
+              <div class="product-footer">
+                <div class="product-price">£2.60 <span>/ 6 eggs</span></div>
+                <button class="add-to-cart" aria-label="Add Eggs to basket" onclick="this.textContent='✓'">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 5. HOW IT WORKS ── -->
+    <section class="how-it-works section-pad" aria-labelledby="howHeading">
+      <div class="container">
+        <div class="text-center" style="margin-bottom: var(--space-3xl);">
+          <span class="section-label">Simple as 1–2–3</span>
+          <h2 class="section-title" id="howHeading">How EcoFoodie Works</h2>
+          <p class="section-subtitle">Getting farm-fresh food has never been easier.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-num" aria-hidden="true">1</div>
+            <h3>Browse & Choose</h3>
+            <p>Explore our seasonal shop and pick from over 200 certified organic products sourced within 30 miles of your home.</p>
+          </div>
+          <div class="step-card reveal delay-2">
+            <div class="step-num" aria-hidden="true">2</div>
+            <h3>Find Your Farm Hub</h3>
+            <p>Choose a nearby Farm Hub collection point. No couriers, no packaging waste — just you and your farmer.</p>
+          </div>
+          <div class="step-card reveal delay-4">
+            <div class="step-num" aria-hidden="true">3</div>
+            <h3>Collect & Enjoy</h3>
+            <p>Pick up your fresh produce, track your carbon savings, and feel great about your food choices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 6. IMPACT NUMBERS ── -->
+    <section class="impact-numbers section-pad" aria-labelledby="impactHeading">
+      <div class="container">
+        <div class="text-center" style="margin-bottom: var(--space-2xl);">
+          <span class="section-label" style="color: var(--green-pale);">Our Collective Impact</span>
+          <h2 class="section-title" id="impactHeading" style="color: var(--warm-white);">Together We're Making a Difference</h2>
+        </div>
+        <div class="impact-nums-grid">
+          <div class="impact-num-item reveal">
+            <span class="impact-num counter" data-target="58420" data-suffix=" kg">0</span>
+            <div class="impact-num-label">CO₂ Saved vs Supermarkets</div>
+          </div>
+          <div class="impact-num-item reveal delay-1">
+            <span class="impact-num counter" data-target="142800" data-suffix=" mi">0</span>
+            <div class="impact-num-label">Food Miles Eliminated</div>
+          </div>
+          <div class="impact-num-item reveal delay-2">
+            <span class="impact-num counter" data-target="47" data-suffix="">0</span>
+            <div class="impact-num-label">Farms Supported</div>
+          </div>
+          <div class="impact-num-item reveal delay-3">
+            <span class="impact-num counter" data-target="12350" data-suffix="+">0</span>
+            <div class="impact-num-label">Community Members</div>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top: var(--space-2xl);">
+          <a href="pages/impact.html" class="btn btn-cream">View Full Impact Report →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 7. TESTIMONIALS ── -->
+    <section class="testimonials section-pad" aria-labelledby="testHeading">
+      <div class="container">
+        <div class="testimonials-header">
+          <span class="section-label">What Our Community Says</span>
+          <h2 class="section-title" id="testHeading">Loved by Local Families</h2>
+        </div>
+        <div class="grid-3">
+          <div class="testimonial-card reveal">
+            <div class="star-rating" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">We've completely stopped going to the supermarket for vegetables. The produce from EcoFoodie is so much fresher and the kids actually eat their greens now!</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">S</div>
+              <div class="author-info">
+                <div class="author-name">Sarah M.</div>
+                <div class="author-location">📍 Brent, NW London</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal delay-2">
+            <div class="star-rating" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">As a chef, I'm very picky about my ingredients. EcoFoodie supplies the freshest herbs and vegetables I've ever cooked with – and I know exactly which farm they came from.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">J</div>
+              <div class="author-info">
+                <div class="author-name">James T.</div>
+                <div class="author-location">📍 Harrow, NW London</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal delay-4">
+            <div class="star-rating" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">The Impact Tracker feature blew my mind – I've personally saved over 40kg of CO₂ in 3 months just by switching to EcoFoodie. Simple app, massive change.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">A</div>
+              <div class="author-info">
+                <div class="author-name">Amara K.</div>
+                <div class="author-location">📍 Camden, NW London</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 8. CTA BANNER ── -->
+    <section class="green-stripe" aria-labelledby="ctaHeading">
+      <div class="container">
+        <span class="section-label" style="color: var(--green-pale);">Ready to Get Started?</span>
+        <h2 id="ctaHeading">Your Local Farm Awaits</h2>
+        <p>Join over 12,000 North West Londoners who've made the switch to local, organic food.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="pages/shop.html" class="btn btn-cream btn-lg">🛒 Shop Now</a>
+          <a href="pages/farmers.html" class="btn btn-outline" style="color:white;border-color:rgba(255,255,255,0.4);">Meet the Farmers</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" aria-label="EcoFoodie Home">
+            <div class="logo-icon" aria-hidden="true">🌿</div>
+            <span class="logo-text" style="color:var(--warm-white);">Eco<span style="color:var(--earth-light);">Foodie</span></span>
+          </a>
+          <p>Connecting North West London residents with local organic farmers since 2019. Farm to Fork — the way it should be.</p>
+          <div class="social-links" aria-label="Social media">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/about.html">About Us</a></li>
+            <li><a href="pages/farmers.html">Meet the Farmers</a></li>
+            <li><a href="pages/shop.html">Seasonal Shop</a></li>
+            <li><a href="pages/impact.html">Impact Tracker</a></li>
+            <li><a href="pages/contact.html">Contact & Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">GDPR Compliance</a></li>
+            <li><a href="#">Organic Certification</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col footer-newsletter">
+          <h4>Stay in the Loop</h4>
+          <p>Get weekly updates on what's in season and farm news.</p>
+          <form class="newsletter-form" id="newsletterForm" aria-label="Newsletter signup">
+            <input type="email" placeholder="Your email address" aria-label="Email address" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+          <div style="margin-top: var(--space-md); font-size: var(--text-xs); color: rgba(255,255,255,0.4);">
+            🔒 We respect your privacy. Unsubscribe anytime.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© 2025 EcoFoodie Ltd. All rights reserved. Registered in England & Wales.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════ GDPR COOKIE BANNER ══════════ -->
+  <div class="cookie-banner hidden" id="cookieBanner" role="alertdialog" aria-labelledby="cookieTitle" aria-describedby="cookieDesc">
+    <p id="cookieDesc">
+      🍪 We use cookies to improve your experience and for analytics.
+      By clicking <strong>Accept</strong>, you consent to our <a href="#">Cookie Policy</a>.
+      We are GDPR compliant.
+    </p>
+    <div class="cookie-actions">
+      <button id="cookieDecline" class="btn btn-outline btn-sm" style="color:white; border-color:rgba(255,255,255,0.3);">Decline</button>
+      <button id="cookieAccept" class="btn btn-primary btn-sm">Accept</button>
+    </div>
+  </div>
+
+  <!-- ══════════ SCRIPTS ══════════ -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

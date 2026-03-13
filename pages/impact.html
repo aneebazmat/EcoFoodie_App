@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===========================================
+    EcoFoodie – Impact Tracker Page (impact.html)
+  =========================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Track the carbon savings and environmental impact of shopping locally with EcoFoodie. Use our carbon savings calculator to see your personal contribution." />
+  <title>Impact Tracker – EcoFoodie | Your Carbon Savings</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/impact.css" />
+</head>
+<body>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <a href="../index.html" class="nav-logo" aria-label="EcoFoodie Home">
+          <div class="logo-icon" aria-hidden="true">🌿</div>
+          <span class="logo-text">Eco<span>Foodie</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks" role="list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html"    class="nav-link">About</a></li>
+          <li><a href="farmers.html"  class="nav-link">Meet the Farmers</a></li>
+          <li><a href="shop.html"     class="nav-link">Seasonal Shop</a></li>
+          <li><a href="impact.html"   class="nav-link active" aria-current="page">Impact Tracker</a></li>
+          <li><a href="contact.html"  class="nav-link">Contact</a></li>
+          <li class="nav-cta"><a href="shop.html" class="btn btn-primary btn-sm">🛒 Start Shopping</a></li>
+        </ul>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero" aria-label="Impact tracker hero">
+      <div class="container">
+        <span class="section-label">Environmental Impact</span>
+        <h1>Your Impact Dashboard</h1>
+        <p>Every local purchase you make reduces carbon emissions. Here's how our community is changing the world.</p>
+      </div>
+    </section>
+
+    <!-- ── LIVE DASHBOARD ── -->
+    <section class="impact-dashboard section-pad" aria-labelledby="dashboardHeading">
+      <div class="container">
+        <div class="text-center" style="margin-bottom: var(--space-2xl);">
+          <span class="section-label">Real-Time Data</span>
+          <h2 class="section-title" id="dashboardHeading">EcoFoodie Community Impact</h2>
+          <div class="live-indicator" aria-live="polite" aria-label="Live data indicator">
+            <div class="live-dot" aria-hidden="true"></div>
+            Live data — updating every few seconds
+          </div>
+        </div>
+
+        <div class="dashboard-grid" aria-label="Impact statistics">
+          <div class="dashboard-card reveal">
+            <span class="dashboard-icon" aria-hidden="true">🌍</span>
+            <span class="dashboard-num" id="liveCO2" aria-label="CO2 saved">58,420</span>
+            <span class="dashboard-unit">kg CO₂ Saved</span>
+            <div class="dashboard-desc">vs. supermarket shopping this year</div>
+          </div>
+          <div class="dashboard-card reveal delay-1">
+            <span class="dashboard-icon" aria-hidden="true">🚗</span>
+            <span class="dashboard-num" id="liveMiles" aria-label="Food miles avoided">142,800</span>
+            <span class="dashboard-unit">Food Miles Avoided</span>
+            <div class="dashboard-desc">equivalent to 5.7× around the Earth</div>
+          </div>
+          <div class="dashboard-card reveal delay-2">
+            <span class="dashboard-icon" aria-hidden="true">🌾</span>
+            <span class="dashboard-num" id="liveFarms">47</span>
+            <span class="dashboard-unit">Farms Supported</span>
+            <div class="dashboard-desc">all within 30 miles of London</div>
+          </div>
+          <div class="dashboard-card reveal delay-3">
+            <span class="dashboard-icon" aria-hidden="true">🛒</span>
+            <span class="dashboard-num" id="liveOrders" aria-label="Orders placed">12,350</span>
+            <span class="dashboard-unit">Local Orders Placed</span>
+            <div class="dashboard-desc">by our North West London community</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CARBON CALCULATOR ── -->
+    <section class="calculator-section section-pad" aria-labelledby="calcHeading">
+      <div class="container">
+        <div class="text-center" style="margin-bottom: var(--space-3xl);">
+          <span class="section-label">How Much Are YOU Saving?</span>
+          <h2 class="section-title" id="calcHeading">Your Personal Carbon Calculator</h2>
+          <p class="section-subtitle">Based on Defra CO₂ emission factors for food transport in the UK.</p>
+        </div>
+
+        <div class="calculator-grid">
+          <!-- Form -->
+          <div class="calculator-form reveal">
+            <form id="carbonCalcForm" aria-label="Carbon savings calculator">
+              <div class="calc-input-group">
+                <label class="calc-label" for="weeklySpend">Weekly grocery spend (£)</label>
+                <input type="number" id="weeklySpend" class="calc-input"
+                  placeholder="e.g. 60" min="1" max="500" required
+                  aria-describedby="spendHint" />
+                <small id="spendHint" style="color:rgba(255,255,255,0.45);font-size:0.8rem;margin-top:4px;display:block;">Enter how much you typically spend on groceries each week</small>
+              </div>
+              <div class="calc-input-group">
+                <label class="calc-label" for="shoppingType">Current shopping method</label>
+                <select id="shoppingType" class="calc-select" required>
+                  <option value="supermarket-drive">🚗 Drive to supermarket</option>
+                  <option value="supermarket-delivery">🚐 Supermarket home delivery</option>
+                  <option value="online-national">📦 National online food delivery</option>
+                </select>
+              </div>
+              <div class="calc-input-group">
+                <label class="calc-label" for="weeklyFreq">Weeks per year you'd shop locally</label>
+                <input type="number" id="weeklyFreq" class="calc-input"
+                  value="52" min="1" max="52" />
+              </div>
+              <button type="submit" class="btn btn-lg calc-btn">
+                🌱 Calculate My Savings
+              </button>
+            </form>
+          </div>
+
+          <!-- Results -->
+          <div class="calculator-results reveal">
+            <!-- Placeholder (shown before calculation) -->
+            <div class="results-placeholder" id="resultsPlaceholder">
+              <span class="placeholder-icon">🌿</span>
+              <p style="color:rgba(255,255,255,0.6);font-size:1rem;">Fill in the calculator on the left to see your personal environmental impact.</p>
+            </div>
+
+            <!-- Results (shown after calculation) -->
+            <div class="results-content" id="resultsContent" aria-live="polite">
+              <div class="result-headline">
+                <span class="result-big-num" id="resultBigNum">0</span>
+                <p>kg of CO₂ you could save per year by switching to EcoFoodie</p>
+              </div>
+              <div class="result-breakdown">
+                <div class="result-row">
+                  <span class="result-row-label">Your current method (weekly)</span>
+                  <span class="result-row-value" id="resultTraditional">—</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">EcoFoodie (local pickup, weekly)</span>
+                  <span class="result-row-value positive" id="resultEcoFoodie">—</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Weekly CO₂ saving</span>
+                  <span class="result-row-value positive" id="resultWeeklySave">—</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Annual CO₂ saving</span>
+                  <span class="result-row-value positive" id="resultAnnualSave">—</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Equivalent tree-planting</span>
+                  <span class="result-row-value" id="resultTrees">—</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Car miles equivalent</span>
+                  <span class="result-row-value" id="resultMiles">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p style="text-align:center;color:rgba(255,255,255,0.45);font-size:0.78rem;margin-top:2rem;">
+          Calculations use Defra 2023 GHG emission factors. Figures are estimates based on average UK food shopping patterns.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── PROGRESS BARS ── -->
+    <section class="progress-section section-pad" aria-labelledby="progressHeading">
+      <div class="container">
+        <span class="section-label">Our 2025 Goals</span>
+        <h2 class="section-title" id="progressHeading">Progress Toward Net Zero</h2>
+
+        <div class="progress-grid">
+          <div>
+            <div class="progress-item reveal">
+              <div class="progress-header">
+                <span class="progress-label">🌍 CO₂ Reduction vs 2020 Baseline</span>
+                <span class="progress-value">78%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="78" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="78% CO2 reduction"></div>
+              </div>
+              <div class="progress-sub">Target: 90% by end of 2025</div>
+            </div>
+            <div class="progress-item reveal">
+              <div class="progress-header">
+                <span class="progress-label">🚗 Food Miles Eliminated</span>
+                <span class="progress-value">65%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="65" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="65% food miles eliminated"></div>
+              </div>
+              <div class="progress-sub">Compared to national average food sourcing</div>
+            </div>
+            <div class="progress-item reveal">
+              <div class="progress-header">
+                <span class="progress-label">♻️ Zero-Plastic Packaging</span>
+                <span class="progress-value">92%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="92" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="92% zero-plastic packaging"></div>
+              </div>
+              <div class="progress-sub">92% of orders use biodegradable packaging</div>
+            </div>
+          </div>
+          <div>
+            <div class="progress-item reveal">
+              <div class="progress-header">
+                <span class="progress-label">👨‍🌾 Farmer Income Increase</span>
+                <span class="progress-value">+34%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="34" style="background:linear-gradient(90deg,var(--earth),var(--earth-light));" role="progressbar" aria-valuenow="34" aria-valuemin="0" aria-valuemax="100" aria-label="34% farmer income increase"></div>
+              </div>
+              <div class="progress-sub">Average income increase for partner farmers vs 2022</div>
+            </div>
+            <div class="progress-item reveal">
+              <div class="progress-header">
+                <span class="progress-label">🏘️ Community Reach</span>
+                <span class="progress-value">62%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="62" style="background:linear-gradient(90deg,#5c7c54,#8fb87a);" role="progressbar" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100" aria-label="62% community reach"></div>
+              </div>
+              <div class="progress-sub">Of North West London boroughs now actively served</div>
+            </div>
+            <div class="progress-item reveal">
+              <div class="progress-header">
+                <span class="progress-label">🌱 Biodiversity Score</span>
+                <span class="progress-value">89%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="89" style="background:linear-gradient(90deg,#2d7a58,#6dbf97);" role="progressbar" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100" aria-label="89% biodiversity score"></div>
+              </div>
+              <div class="progress-sub">Partner farms scoring high on biodiversity metrics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── COMMUNITY MAP ── -->
+    <section class="community-map section-pad" aria-labelledby="mapHeading">
+      <div class="container">
+        <span class="section-label">Where We Operate</span>
+        <h2 class="section-title" id="mapHeading">Farm Hub Map</h2>
+        <p class="section-subtitle">Collection points across North West London, bringing farms closer to you.</p>
+
+        <div class="map-placeholder" role="img" aria-label="Map showing EcoFoodie Farm Hub locations across North West London">
+          <!-- Decorative map markers -->
+          <div class="map-marker" style="top:25%;left:35%;" title="Brent Farm Hub" aria-label="Brent Farm Hub"></div>
+          <div class="map-marker" style="top:18%;left:55%;" title="Barnet Farm Hub" aria-label="Barnet Farm Hub"></div>
+          <div class="map-marker" style="top:40%;left:20%;" title="Harrow Farm Hub" aria-label="Harrow Farm Hub"></div>
+          <div class="map-marker" style="top:55%;left:15%;" title="Hillingdon Farm Hub" aria-label="Hillingdon Farm Hub"></div>
+          <div class="map-marker" style="top:60%;left:40%;" title="Ealing Farm Hub" aria-label="Ealing Farm Hub"></div>
+          <div class="map-marker" style="top:30%;left:68%;" title="Haringey Farm Hub" aria-label="Haringey Farm Hub"></div>
+          <div class="map-marker" style="top:10%;left:42%;" title="Hertfordshire Junction Hub" aria-label="Hertfordshire Junction Hub"></div>
+          <div class="map-marker" style="top:70%;left:58%;" title="Camden Farm Hub" aria-label="Camden Farm Hub"></div>
+
+          <div class="map-center-card">
+            <h3>🗺️ 8 Farm Hubs Active</h3>
+            <p>Covering Brent, Barnet, Harrow, Ealing, Camden, Haringey, Hillingdon & Hertfordshire</p>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:var(--space-xl);">
+          <a href="contact.html" class="btn btn-primary">Find Your Nearest Hub →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="green-stripe">
+      <div class="container">
+        <h2>Start Making an Impact Today</h2>
+        <p>Every local purchase reduces your carbon footprint. Browse this week's fresh, seasonal produce.</p>
+        <a href="shop.html" class="btn btn-cream btn-lg">🛒 Shop Now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo"><div class="logo-icon">🌿</div><span class="logo-text" style="color:var(--warm-white);">Eco<span style="color:var(--earth-light);">Foodie</span></span></a>
+          <p>Connecting North West London residents with local organic farmers since 2019.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="farmers.html">Meet the Farmers</a></li>
+            <li><a href="shop.html">Seasonal Shop</a></li>
+            <li><a href="impact.html">Impact Tracker</a></li>
+            <li><a href="contact.html">Contact & Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">GDPR Compliance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay in the Loop</h4>
+          <p>Get weekly updates on what's in season.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" aria-label="Email" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 EcoFoodie Ltd. All rights reserved.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-banner hidden" id="cookieBanner" role="alertdialog">
+    <p>🍪 We use cookies to improve your experience. <a href="#">Cookie Policy</a>.</p>
+    <div class="cookie-actions">
+      <button id="cookieDecline" class="btn btn-outline btn-sm" style="color:white;border-color:rgba(255,255,255,0.3);">Decline</button>
+      <button id="cookieAccept" class="btn btn-primary btn-sm">Accept</button>
+    </div>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/impact.js" defer></script>
+</body>
+</html>

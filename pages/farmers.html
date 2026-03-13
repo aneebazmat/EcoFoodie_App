@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===========================================
+    EcoFoodie – Meet the Farmers Page (farmers.html)
+  =========================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet the local organic farmers behind EcoFoodie. 47 dedicated growers across North West London bringing fresh, certified organic produce to your table." />
+  <title>Meet the Farmers – EcoFoodie | Local Organic Growers</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/farmers.css" />
+</head>
+<body>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <a href="../index.html" class="nav-logo" aria-label="EcoFoodie Home">
+          <div class="logo-icon" aria-hidden="true">🌿</div>
+          <span class="logo-text">Eco<span>Foodie</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks" role="list">
+          <li><a href="../index.html"  class="nav-link">Home</a></li>
+          <li><a href="about.html"     class="nav-link">About</a></li>
+          <li><a href="farmers.html"   class="nav-link active" aria-current="page">Meet the Farmers</a></li>
+          <li><a href="shop.html"      class="nav-link">Seasonal Shop</a></li>
+          <li><a href="impact.html"    class="nav-link">Impact Tracker</a></li>
+          <li><a href="contact.html"   class="nav-link">Contact</a></li>
+          <li class="nav-cta"><a href="shop.html" class="btn btn-primary btn-sm">🛒 Start Shopping</a></li>
+        </ul>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero" aria-label="Farmers page hero">
+      <div class="container">
+        <span class="section-label">The People Behind Your Food</span>
+        <h1>Meet the Farmers</h1>
+        <p>47 passionate organic growers, all within 30 miles of your door.</p>
+      </div>
+    </section>
+
+    <!-- ── CERTIFICATIONS STRIP ── -->
+    <div class="certifications">
+      <p class="cert-label">All farms are certified by</p>
+      <div class="cert-row">
+        <div class="cert-item"><span class="cert-icon">🏆</span><span class="cert-name">Soil Association Organic</span></div>
+        <div class="cert-item"><span class="cert-icon">🌱</span><span class="cert-name">LEAF Certified</span></div>
+        <div class="cert-item"><span class="cert-icon">✅</span><span class="cert-name">Red Tractor Assured</span></div>
+        <div class="cert-item"><span class="cert-icon">🌍</span><span class="cert-name">Rainforest Alliance</span></div>
+        <div class="cert-item"><span class="cert-icon">🐝</span><span class="cert-name">Bee Friendly Farming</span></div>
+      </div>
+    </div>
+
+    <!-- ── SPOTLIGHT ── -->
+    <section class="farmer-spotlight section-pad" aria-labelledby="spotlightHeading">
+      <div class="container">
+        <div class="spotlight-grid">
+          <div class="spotlight-img reveal">
+            <img src="../assets/images/farmer1.png" alt="Thomas Whitfield, founder of Green Acre Farm in Harrow, standing in his organic vegetable fields" loading="lazy" />
+          </div>
+          <div class="spotlight-content reveal">
+            <span class="section-label">Featured Farmer</span>
+            <h2 id="spotlightHeading">Thomas Whitfield</h2>
+            <div style="font-size: var(--text-lg); color: var(--green-pale); font-weight: 600; margin-bottom: var(--space-md);">Green Acre Farm, Harrow</div>
+            <p>"I've been farming this land for 22 years. When EcoFoodie approached me, I was sceptical — I'd tried other platforms and always felt like a product, not a partner. But they're different. I set my own prices, I tell my own story, and my customers actually know who I am."</p>
+            <p>Thomas grows over 35 varieties of heirloom vegetables using traditional composting methods and no synthetic inputs. His farm has been certified organic by the Soil Association since 2004.</p>
+            <div class="spotlight-stats">
+              <div class="spotlight-stat">
+                <span class="spotlight-stat-num">35+</span>
+                <span class="spotlight-stat-label">Varieties grown</span>
+              </div>
+              <div class="spotlight-stat">
+                <span class="spotlight-stat-num">22</span>
+                <span class="spotlight-stat-label">Years farming</span>
+              </div>
+              <div class="spotlight-stat">
+                <span class="spotlight-stat-num">4.9★</span>
+                <span class="spotlight-stat-label">Customer rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FARMERS GRID ── -->
+    <section class="farmers-grid-section section-pad" aria-labelledby="farmersGridHeading">
+      <div class="container">
+        <span class="section-label">All Our Farmers</span>
+        <h2 class="section-title" id="farmersGridHeading">The Full EcoFoodie Family</h2>
+        <p class="section-subtitle">Every farmer on our platform is personally vetted and organically certified.</p>
+
+        <div class="farmers-grid">
+
+          <!-- Farmer 1 -->
+          <article class="farmer-card reveal" aria-label="Green Acre Farm">
+            <div class="farmer-card-img">
+              <img src="../assets/images/farmer1.png" alt="Thomas Whitfield of Green Acre Farm" loading="lazy" />
+              <div class="farmer-speciality"><span class="badge badge-green">Vegetables</span></div>
+            </div>
+            <div class="farmer-card-body">
+              <h3 class="farmer-name">Thomas Whitfield</h3>
+              <div class="farmer-farm">🌾 Green Acre Farm</div>
+              <div class="farmer-location">Harrow, NW London</div>
+              <p class="farmer-bio">Third-generation farmer specialising in heirloom vegetables. Over 35 varieties grown using traditional regenerative methods with zero synthetic inputs since 2002.</p>
+              <div class="farmer-products">
+                <span class="farmer-product-tag">🍅 Tomatoes</span>
+                <span class="farmer-product-tag">🥒 Courgettes</span>
+                <span class="farmer-product-tag">🥗 Salad Leaves</span>
+                <span class="farmer-product-tag">🧅 Onions</span>
+              </div>
+              <div class="farmer-footer">
+                <div class="farmer-rating">
+                  <span class="stars" aria-label="4.9 stars">★★★★★</span>
+                  <span class="rating-num">4.9</span>
+                </div>
+                <a href="shop.html" class="btn btn-outline btn-sm">Shop Farm</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Farmer 2 -->
+          <article class="farmer-card reveal delay-1" aria-label="Herb Haven">
+            <div class="farmer-card-img">
+              <img src="../assets/images/farmer2.png" alt="Sarah Okonkwo of Herb Haven" loading="lazy" />
+              <div class="farmer-speciality"><span class="badge badge-green">Herbs</span></div>
+            </div>
+            <div class="farmer-card-body">
+              <h3 class="farmer-name">Sarah Okonkwo</h3>
+              <div class="farmer-farm">🌿 Herb Haven</div>
+              <div class="farmer-location">Barnet, NW London</div>
+              <p class="farmer-bio">Botanist turned farmer, Sarah runs North West London's most diverse herb garden with over 60 varieties of culinary and medicinal herbs, all grown without pesticides.</p>
+              <div class="farmer-products">
+                <span class="farmer-product-tag">🌿 Rosemary</span>
+                <span class="farmer-product-tag">🍃 Mint</span>
+                <span class="farmer-product-tag">🌱 Basil</span>
+                <span class="farmer-product-tag">🌸 Lavender</span>
+              </div>
+              <div class="farmer-footer">
+                <div class="farmer-rating">
+                  <span class="stars" aria-label="5 stars">★★★★★</span>
+                  <span class="rating-num">5.0</span>
+                </div>
+                <a href="shop.html" class="btn btn-outline btn-sm">Shop Farm</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Farmer 3 (emoji-based placeholder) -->
+          <article class="farmer-card reveal delay-2" aria-label="Cressida Dairy">
+            <div class="farmer-card-img">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#d0eaf8,#b0d8f0);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🐄</div>
+              <div class="farmer-speciality"><span class="badge badge-earth">Dairy</span></div>
+            </div>
+            <div class="farmer-card-body">
+              <h3 class="farmer-name">Robert & Mary Cress</h3>
+              <div class="farmer-farm">🥛 Cressida Dairy</div>
+              <div class="farmer-location">Watford (Hertfordshire border)</div>
+              <p class="farmer-bio">Family dairy farm producing award-winning organic whole milk, yoghurt, and cheese from a herd of 80 Guernsey cows raised on organic pastures year-round.</p>
+              <div class="farmer-products">
+                <span class="farmer-product-tag">🥛 Whole Milk</span>
+                <span class="farmer-product-tag">🧀 Cheddar</span>
+                <span class="farmer-product-tag">🍶 Yoghurt</span>
+              </div>
+              <div class="farmer-footer">
+                <div class="farmer-rating">
+                  <span class="stars" aria-label="4.8 stars">★★★★★</span>
+                  <span class="rating-num">4.8</span>
+                </div>
+                <a href="shop.html" class="btn btn-outline btn-sm">Shop Farm</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Farmer 4 -->
+          <article class="farmer-card reveal" aria-label="Sunberry Farm">
+            <div class="farmer-card-img">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#ffe0ee,#ffb8d4);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🍓</div>
+              <div class="farmer-speciality"><span class="badge badge-green">Fruits</span></div>
+            </div>
+            <div class="farmer-card-body">
+              <h3 class="farmer-name">Ahmed Al-Rashid</h3>
+              <div class="farmer-farm">🍓 Sunberry Farm</div>
+              <div class="farmer-location">Ealing, West London</div>
+              <p class="farmer-bio">Specialising in berry fruits and orchard produce, Ahmed's poly-tunnel and open-field operation produces some of the sweetest strawberries and blueberries in the region.</p>
+              <div class="farmer-products">
+                <span class="farmer-product-tag">🍓 Strawberries</span>
+                <span class="farmer-product-tag">🫐 Blueberries</span>
+                <span class="farmer-product-tag">🍒 Cherries</span>
+              </div>
+              <div class="farmer-footer">
+                <div class="farmer-rating">
+                  <span class="stars" aria-label="4.9 stars">★★★★★</span>
+                  <span class="rating-num">4.9</span>
+                </div>
+                <a href="shop.html" class="btn btn-outline btn-sm">Shop Farm</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Farmer 5 -->
+          <article class="farmer-card reveal delay-1" aria-label="Happy Hen Farm">
+            <div class="farmer-card-img">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#fff9e0,#ffebb0);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🐔</div>
+              <div class="farmer-speciality"><span class="badge badge-gold">Free Range</span></div>
+            </div>
+            <div class="farmer-card-body">
+              <h3 class="farmer-name">Linda & Paul Benson</h3>
+              <div class="farmer-farm">🥚 Happy Hen Farm</div>
+              <div class="farmer-location">Uxbridge, Hillingdon</div>
+              <p class="farmer-bio">Home to 400 free-range hens on a 12-acre plot, the Bensons have been supplying North West London with the freshest, most ethically produced eggs for over 15 years.</p>
+              <div class="farmer-products">
+                <span class="farmer-product-tag">🥚 Free-Range Eggs</span>
+                <span class="farmer-product-tag">🐓 Poultry</span>
+              </div>
+              <div class="farmer-footer">
+                <div class="farmer-rating">
+                  <span class="stars" aria-label="4.7 stars">★★★★☆</span>
+                  <span class="rating-num">4.7</span>
+                </div>
+                <a href="shop.html" class="btn btn-outline btn-sm">Shop Farm</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Farmer 6 -->
+          <article class="farmer-card reveal delay-2" aria-label="Meadow Roots">
+            <div class="farmer-card-img">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#f5e0ff,#e0beff);display:flex;align-items:center;justify-content:center;font-size:5rem;" aria-hidden="true">🌾</div>
+              <div class="farmer-speciality"><span class="badge badge-green">Root Vegetables</span></div>
+            </div>
+            <div class="farmer-card-body">
+              <h3 class="farmer-name">Priya Sharma</h3>
+              <div class="farmer-farm">🥕 Meadow Roots</div>
+              <div class="farmer-location">Brent, NW London</div>
+              <p class="farmer-bio">Priya combines traditional Indian agricultural wisdom with modern organic farming techniques, growing an extraordinary range of root vegetables and aromatics on her 8-acre plot.</p>
+              <div class="farmer-products">
+                <span class="farmer-product-tag">🥕 Carrots</span>
+                <span class="farmer-product-tag">🫛 Beetroot</span>
+                <span class="farmer-product-tag">🧄 Garlic</span>
+                <span class="farmer-product-tag">🥔 Potatoes</span>
+              </div>
+              <div class="farmer-footer">
+                <div class="farmer-rating">
+                  <span class="stars" aria-label="4.8 stars">★★★★★</span>
+                  <span class="rating-num">4.8</span>
+                </div>
+                <a href="shop.html" class="btn btn-outline btn-sm">Shop Farm</a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /farmers-grid -->
+      </div>
+    </section>
+
+    <!-- ── JOIN CTA ── -->
+    <section class="farmer-join section-pad" aria-labelledby="joinHeading">
+      <div class="container">
+        <span class="section-label">Grow with Us</span>
+        <h2 id="joinHeading">Are You a Local Organic Farmer?</h2>
+        <p>Join the EcoFoodie network. Reach thousands of customers without any commission fees.</p>
+        <div class="farmer-join-benefits">
+          <span class="join-benefit">Zero commission on first 50 orders</span>
+          <span class="join-benefit">Free profile & onboarding</span>
+          <span class="join-benefit">Set your own prices</span>
+          <span class="join-benefit">Direct customer relationships</span>
+          <span class="join-benefit">GDPR-compliant data handling</span>
+        </div>
+        <a href="contact.html" class="btn btn-primary btn-lg">Apply to Join →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo"><div class="logo-icon">🌿</div><span class="logo-text" style="color:var(--warm-white);">Eco<span style="color:var(--earth-light);">Foodie</span></span></a>
+          <p>Connecting North West London residents with local organic farmers since 2019.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="farmers.html">Meet the Farmers</a></li>
+            <li><a href="shop.html">Seasonal Shop</a></li>
+            <li><a href="impact.html">Impact Tracker</a></li>
+            <li><a href="contact.html">Contact & Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">GDPR Compliance</a></li>
+            <li><a href="#">Organic Certification</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay in the Loop</h4>
+          <p>Get weekly updates on what's in season.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" aria-label="Email" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 EcoFoodie Ltd. All rights reserved.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-banner hidden" id="cookieBanner" role="alertdialog">
+    <p>🍪 We use cookies to improve your experience. <a href="#">Cookie Policy</a>.</p>
+    <div class="cookie-actions">
+      <button id="cookieDecline" class="btn btn-outline btn-sm" style="color:white;border-color:rgba(255,255,255,0.3);">Decline</button>
+      <button id="cookieAccept" class="btn btn-primary btn-sm">Accept</button>
+    </div>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

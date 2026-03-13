@@ -1,0 +1,529 @@
+/* ============================================================
+   EcoFoodie – Global Stylesheet
+   Includes: CSS Variables, Reset, Typography, Navbar, Footer,
+             Cookie Banner, Utility Classes, Animations
+   Author: EcoFoodie Dev Team
+   ============================================================ */
+
+/* ── 1. Google Fonts Import ── */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── 2. CSS Custom Properties (Design Tokens) ── */
+:root {
+  /* Colour Palette */
+  --green-dark:    #2d5a27;
+  --green-mid:     #4a7c42;
+  --green-light:   #8fb87a;
+  --green-pale:    #c8dfb8;
+  --cream:         #f8f4ed;
+  --cream-dark:    #ede8df;
+  --warm-white:    #ffffff;
+  --earth:         #7c5c3a;
+  --earth-light:   #b0875c;
+  --text-dark:     #1a2e15;
+  --text-mid:      #4a5a42;
+  --text-light:    #7a8c72;
+  --red-error:     #c0392b;
+  --gold:          #d4a843;
+
+  /* Spacing Scale */
+  --space-xs:  0.25rem;
+  --space-sm:  0.5rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 5rem;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --text-xs:   0.75rem;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-lg:   1.125rem;
+  --text-xl:   1.25rem;
+  --text-2xl:  1.5rem;
+  --text-3xl:  1.875rem;
+  --text-4xl:  2.25rem;
+  --text-5xl:  3rem;
+  --text-6xl:  3.75rem;
+
+  /* Borders & Radii */
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  32px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 3px rgba(45, 90, 39, 0.08);
+  --shadow-md:  0 4px 16px rgba(45, 90, 39, 0.12);
+  --shadow-lg:  0 8px 32px rgba(45, 90, 39, 0.18);
+  --shadow-xl:  0 20px 60px rgba(45, 90, 39, 0.22);
+
+  /* Navbar */
+  --navbar-height: 72px;
+
+  /* Transitions */
+  --transition-fast:   all 0.18s ease;
+  --transition-normal: all 0.3s ease;
+  --transition-slow:   all 0.5s ease;
+}
+
+/* ── 3. Modern CSS Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background-color: var(--cream);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img, video { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+input, textarea, select { font-family: inherit; }
+
+/* ── 4. Typography Utilities ── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-dark);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green-mid);
+  margin-bottom: var(--space-sm);
+}
+
+.section-title {
+  font-size: clamp(var(--text-3xl), 4vw, var(--text-5xl));
+  color: var(--text-dark);
+  margin-bottom: var(--space-md);
+}
+
+.section-subtitle {
+  font-size: var(--text-lg);
+  color: var(--text-mid);
+  max-width: 600px;
+}
+
+.text-center { text-align: center; }
+.text-center .section-subtitle { margin: 0 auto; }
+
+/* ── 5. Layout Utilities ── */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+.section-pad {
+  padding: var(--space-3xl) 0;
+}
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-xl); }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl); }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-lg); }
+
+/* ── 6. Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 0.85rem 2rem;
+  border-radius: var(--radius-full);
+  font-size: var(--text-base);
+  font-weight: 600;
+  font-family: var(--font-body);
+  transition: var(--transition-normal);
+  cursor: pointer;
+  border: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+  color: var(--warm-white);
+  box-shadow: 0 4px 15px rgba(45, 90, 39, 0.35);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(45, 90, 39, 0.45);
+}
+.btn-primary:active { transform: translateY(0); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--green-dark);
+  border-color: var(--green-dark);
+}
+.btn-outline:hover {
+  background: var(--green-dark);
+  color: var(--warm-white);
+  transform: translateY(-2px);
+}
+
+.btn-cream {
+  background: var(--cream);
+  color: var(--green-dark);
+  border-color: var(--cream);
+}
+.btn-cream:hover {
+  background: var(--warm-white);
+  transform: translateY(-2px);
+}
+
+.btn-sm { padding: 0.6rem 1.4rem; font-size: var(--text-sm); }
+.btn-lg { padding: 1.1rem 2.5rem; font-size: var(--text-xl); }
+
+/* ── 7. Sticky Glassmorphism Navbar ── */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  height: var(--navbar-height);
+  background: rgba(248, 244, 237, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(143, 184, 122, 0.2);
+  transition: var(--transition-normal);
+}
+
+.navbar.scrolled {
+  background: rgba(248, 244, 237, 0.97);
+  box-shadow: var(--shadow-md);
+}
+
+.navbar .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nav-logo .logo-icon {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+}
+
+.nav-logo .logo-text {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--green-dark);
+}
+.nav-logo .logo-text span { color: var(--earth); }
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-mid);
+  transition: var(--transition-fast);
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 50%; right: 50%;
+  height: 2px;
+  background: var(--green-mid);
+  border-radius: var(--radius-full);
+  transition: var(--transition-fast);
+}
+
+.nav-link:hover { color: var(--green-dark); }
+.nav-link:hover::after,
+.nav-link.active::after { left: 10%; right: 10%; }
+.nav-link.active { color: var(--green-dark); font-weight: 600; }
+
+/* Nav CTA */
+.nav-cta { margin-left: var(--space-md); }
+
+/* Hamburger */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  transition: var(--transition-fast);
+}
+.nav-hamburger span {
+  display: block;
+  height: 2px;
+  background: var(--green-dark);
+  border-radius: var(--radius-full);
+  transition: var(--transition-normal);
+}
+.nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Mobile Nav */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0; right: 0;
+    background: rgba(248, 244, 237, 0.98);
+    backdrop-filter: blur(20px);
+    padding: var(--space-xl) var(--space-xl) var(--space-2xl);
+    border-bottom: 1px solid var(--green-pale);
+    box-shadow: var(--shadow-lg);
+    gap: var(--space-xs);
+    align-items: flex-start;
+  }
+  .nav-links.open { display: flex; }
+  .nav-link { font-size: var(--text-base); padding: var(--space-sm) var(--space-md); width: 100%; }
+  .nav-cta { width: 100%; text-align: center; }
+  .nav-cta .btn { width: 100%; justify-content: center; }
+  .nav-hamburger { display: flex; }
+}
+
+/* Page offset for fixed navbar */
+.page-content { padding-top: var(--navbar-height); }
+
+/* ── 8. Page Hero (reusable inner-page hero) ── */
+.page-hero {
+  padding: var(--space-3xl) 0;
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 60%, var(--green-light) 100%);
+  color: var(--warm-white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='30' cy='30' r='1.5' fill='rgba(255,255,255,0.07)'/%3E%3C/svg%3E") repeat;
+}
+.page-hero .container { position: relative; z-index: 1; }
+.page-hero h1 { font-size: clamp(var(--text-3xl), 5vw, var(--text-6xl)); color: var(--warm-white); margin-bottom: var(--space-md); }
+.page-hero p  { font-size: var(--text-xl); max-width: 650px; margin: 0 auto; opacity: 0.9; }
+.page-hero .section-label { color: var(--green-pale); }
+
+/* ── 9. Cards ── */
+.card {
+  background: var(--warm-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+}
+.card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+/* ── 10. Tag / Badge ── */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.badge-green { background: var(--green-pale); color: var(--green-dark); }
+.badge-earth  { background: #f0e6d8; color: var(--earth); }
+.badge-gold   { background: #fdf3d9; color: #a07820; }
+
+/* ── 11. Footer ── */
+.site-footer {
+  background: var(--text-dark);
+  color: rgba(255,255,255,0.75);
+  padding: var(--space-3xl) 0 var(--space-xl);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1.2fr;
+  gap: var(--space-2xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.footer-brand .nav-logo .logo-text { color: var(--warm-white); }
+.footer-brand p {
+  margin-top: var(--space-md);
+  line-height: 1.7;
+  font-size: var(--text-sm);
+  max-width: 280px;
+}
+
+.footer-col h4 {
+  color: var(--warm-white);
+  font-size: var(--text-base);
+  margin-bottom: var(--space-lg);
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+.footer-col ul { display: flex; flex-direction: column; gap: var(--space-sm); }
+.footer-col a { font-size: var(--text-sm); transition: var(--transition-fast); }
+.footer-col a:hover { color: var(--green-light); }
+
+.footer-newsletter p { font-size: var(--text-sm); margin-bottom: var(--space-md); }
+.newsletter-form { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.08);
+  border-radius: var(--radius-full);
+  color: var(--warm-white);
+  font-size: var(--text-sm);
+}
+.newsletter-form input::placeholder { color: rgba(255,255,255,0.45); }
+.newsletter-form input:focus { outline: none; border-color: var(--green-light); }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  font-size: var(--text-sm);
+}
+.footer-bottom-links { display: flex; gap: var(--space-lg); }
+.footer-bottom-links a:hover { color: var(--green-light); }
+
+.social-links { display: flex; gap: var(--space-sm); margin-top: var(--space-md); }
+.social-link {
+  width: 36px; height: 36px;
+  border-radius: var(--radius-full);
+  background: rgba(255,255,255,0.1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  transition: var(--transition-fast);
+}
+.social-link:hover { background: var(--green-mid); transform: translateY(-2px); }
+
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+
+/* ── 12. GDPR Cookie Banner ── */
+.cookie-banner {
+  position: fixed;
+  bottom: var(--space-lg);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2000;
+  width: min(96vw, 700px);
+  background: var(--text-dark);
+  color: rgba(255,255,255,0.88);
+  padding: var(--space-lg) var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+  transition: var(--transition-slow);
+}
+.cookie-banner.hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(20px);
+}
+.cookie-banner p { font-size: var(--text-sm); flex: 1; min-width: 200px; }
+.cookie-banner p a { color: var(--green-light); text-decoration: underline; }
+.cookie-actions { display: flex; gap: var(--space-sm); flex-shrink: 0; }
+
+/* ── 13. Scroll-reveal Animation ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* Staggered delay helpers */
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+
+/* ── 14. Divider ── */
+.divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--green-pale), transparent);
+  margin: var(--space-2xl) 0;
+}
+
+/* ── 15. Green Banner Stripe ── */
+.green-stripe {
+  background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+  color: var(--warm-white);
+  padding: var(--space-2xl) 0;
+  text-align: center;
+}
+.green-stripe h2 { color: var(--warm-white); margin-bottom: var(--space-md); }
+.green-stripe p  { opacity: 0.88; margin-bottom: var(--space-xl); }
+
+/* ── Responsive Grids ── */
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .container { padding: 0 var(--space-lg); }
+  .section-pad { padding: var(--space-2xl) 0; }
+}
+@media (max-width: 540px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+}

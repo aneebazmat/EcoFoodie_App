@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===========================================
+    EcoFoodie – Contact & Support Page (contact.html)
+  =========================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with EcoFoodie for customer support, farmer registration, or general enquiries. Based in North West London." />
+  <title>Contact & Support – EcoFoodie | Get in Touch</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/contact.css" />
+</head>
+<body>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <a href="../index.html" class="nav-logo" aria-label="EcoFoodie Home">
+          <div class="logo-icon" aria-hidden="true">🌿</div>
+          <span class="logo-text">Eco<span>Foodie</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks" role="list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html"    class="nav-link">About</a></li>
+          <li><a href="farmers.html"  class="nav-link">Meet the Farmers</a></li>
+          <li><a href="shop.html"     class="nav-link">Seasonal Shop</a></li>
+          <li><a href="impact.html"   class="nav-link">Impact Tracker</a></li>
+          <li><a href="contact.html"  class="nav-link active" aria-current="page">Contact</a></li>
+          <li class="nav-cta"><a href="shop.html" class="btn btn-primary btn-sm">🛒 Start Shopping</a></li>
+        </ul>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero" aria-label="Contact page hero">
+      <div class="container">
+        <span class="section-label">We're Here to Help</span>
+        <h1>Contact & Support</h1>
+        <p>Questions about your order, a farm enquiry, or want to join our platform? We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <!-- ── CONTACT MAIN SECTION ── -->
+    <section class="contact-section section-pad" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Contact Info Sidebar -->
+          <aside class="contact-info reveal">
+            <span class="section-label">Reach Us</span>
+            <h2 id="contactHeading">Get in Touch</h2>
+            <p class="lead">We aim to respond to all enquiries within 24 hours. Our support team is available Monday–Saturday, 8am–6pm.</p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">📍</div>
+                <div class="contact-item-text">
+                  <h4>Our Address</h4>
+                  <p>EcoFoodie Ltd<br />12 Harvest Lane, Brent<br />London, NW10 4GF</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">📞</div>
+                <div class="contact-item-text">
+                  <h4>Phone</h4>
+                  <a href="tel:+442071234567">+44 (0)20 7123 4567</a>
+                  <p>Mon–Sat, 8am–6pm</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">📧</div>
+                <div class="contact-item-text">
+                  <h4>Email</h4>
+                  <a href="mailto:hello@ecofoodie.co.uk">hello@ecofoodie.co.uk</a>
+                  <p>We respond within 24 hours</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">👨‍🌾</div>
+                <div class="contact-item-text">
+                  <h4>Farmer Partnerships</h4>
+                  <a href="mailto:farmers@ecofoodie.co.uk">farmers@ecofoodie.co.uk</a>
+                  <p>Join our platform or ask about hosting a Farm Hub</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social -->
+            <div class="contact-social">
+              <h4>Find Us Online</h4>
+              <div class="social-row">
+                <button class="social-btn" aria-label="Follow on Instagram">📷 Instagram</button>
+                <button class="social-btn" aria-label="Like on Facebook">📘 Facebook</button>
+                <button class="social-btn" aria-label="Follow on Twitter">🐦 Twitter</button>
+              </div>
+            </div>
+
+            <!-- GDPR Note -->
+            <div style="margin-top:var(--space-xl);padding:var(--space-md);background:var(--cream);border-radius:var(--radius-md);border-left:3px solid var(--green-mid);">
+              <p style="font-size:var(--text-xs);color:var(--text-light);">
+                🔒 <strong>GDPR Notice:</strong> Any personal data you submit via our contact forms is processed in accordance with UK GDPR and our <a href="#" style="color:var(--green-dark);text-decoration:underline;">Privacy Policy</a>. We will never share your data with third parties without consent.
+              </p>
+            </div>
+          </aside>
+
+          <!-- Contact Form Card -->
+          <div class="contact-form-card reveal">
+            <h3 class="form-title">Send us a Message</h3>
+            <p class="form-subtitle">Fill in the form below and we'll get back to you as soon as possible.</p>
+
+            <!-- Tabs -->
+            <div class="form-tabs" role="tablist" aria-label="Contact form type">
+              <button class="form-tab active" data-tab="customerPanel" role="tab" aria-selected="true" aria-controls="customerPanel" id="customerTab">💬 General Enquiry</button>
+              <button class="form-tab"        data-tab="farmerPanel"   role="tab" aria-selected="false" aria-controls="farmerPanel" id="farmerTab">👨‍🌾 Farmer Registration</button>
+            </div>
+
+            <!-- General Enquiry Panel -->
+            <div class="tab-panel active" id="customerPanel" role="tabpanel" aria-labelledby="customerTab">
+              <div id="contactFeedback" class="form-feedback">
+                <span class="feedback-icon">✅</span>
+                <h3>Message Sent!</h3>
+                <p>Thank you for reaching out. We'll be in touch within 24 hours.</p>
+              </div>
+              <form id="contactForm" novalidate aria-label="General contact form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="firstName">First Name <span class="required" aria-hidden="true">*</span></label>
+                    <input type="text" id="firstName" class="form-input" placeholder="e.g. Sarah" required autocomplete="given-name" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="lastName">Last Name <span class="required" aria-hidden="true">*</span></label>
+                    <input type="text" id="lastName" class="form-input" placeholder="e.g. Jones" required autocomplete="family-name" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+                  <input type="email" id="email" class="form-input" placeholder="sarah@example.com" required autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="phone">Phone Number</label>
+                  <input type="tel" id="phone" class="form-input" placeholder="+44 07xxx xxxxxx" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="enquiryType">Enquiry Type <span class="required" aria-hidden="true">*</span></label>
+                  <select id="enquiryType" class="form-select" required>
+                    <option value="">Select a category…</option>
+                    <option value="order">Order or Delivery Issue</option>
+                    <option value="product">Product / Quality Query</option>
+                    <option value="account">Account or Billing</option>
+                    <option value="hub">Farm Hub Information</option>
+                    <option value="partnership">Partnership Enquiry</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="message">Your Message <span class="required" aria-hidden="true">*</span></label>
+                  <textarea id="message" class="form-textarea" placeholder="Tell us what's on your mind…" required rows="5"></textarea>
+                </div>
+                <div class="form-group">
+                  <div class="form-checkbox-group">
+                    <label class="form-checkbox">
+                      <input type="checkbox" id="gdprConsent" required />
+                      I agree to EcoFoodie's <a href="#" style="color:var(--green-dark);text-decoration:underline;">Privacy Policy</a> and consent to the processing of my personal data. <span class="required" aria-hidden="true">*</span>
+                    </label>
+                    <label class="form-checkbox">
+                      <input type="checkbox" id="newsletter" />
+                      Sign me up for the EcoFoodie newsletter (optional)
+                    </label>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary form-submit-btn">
+                  📨 Send Message
+                </button>
+              </form>
+            </div>
+
+            <!-- Farmer Registration Panel -->
+            <div class="tab-panel" id="farmerPanel" role="tabpanel" aria-labelledby="farmerTab">
+              <div id="farmerFeedback" class="form-feedback">
+                <span class="feedback-icon">🌾</span>
+                <h3>Application Received!</h3>
+                <p>Thank you for your interest in joining EcoFoodie. Our partnerships team will contact you within 2 working days.</p>
+              </div>
+              <form id="farmerRegForm" novalidate aria-label="Farmer registration form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="farmerName">Full Name <span class="required" aria-hidden="true">*</span></label>
+                    <input type="text" id="farmerName" class="form-input" placeholder="Your full name" required autocomplete="name" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="farmName">Farm Name <span class="required" aria-hidden="true">*</span></label>
+                    <input type="text" id="farmName" class="form-input" placeholder="e.g. Green Acre Farm" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="farmerEmail">Email Address <span class="required" aria-hidden="true">*</span></label>
+                  <input type="email" id="farmerEmail" class="form-input" placeholder="farm@example.com" required autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="farmerPhone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+                  <input type="tel" id="farmerPhone" class="form-input" placeholder="+44 07xxx xxxxxx" required autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="farmLocation">Farm Location / Postcode <span class="required" aria-hidden="true">*</span></label>
+                  <input type="text" id="farmLocation" class="form-input" placeholder="e.g. NW10 or Harrow, Middlesex" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="farmProducts">Main Products</label>
+                  <select id="farmProducts" class="form-select">
+                    <option value="">Select primary produce type…</option>
+                    <option value="vegetables">Vegetables</option>
+                    <option value="fruits">Fruits</option>
+                    <option value="dairy">Dairy</option>
+                    <option value="eggs">Eggs & Poultry</option>
+                    <option value="herbs">Herbs</option>
+                    <option value="mixed">Mixed / Multi-produce</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="certification">Organic Certification</label>
+                  <select id="certification" class="form-select">
+                    <option value="">Select certification…</option>
+                    <option value="soil">Soil Association</option>
+                    <option value="leaf">LEAF Certified</option>
+                    <option value="red-tractor">Red Tractor</option>
+                    <option value="none">Not yet certified (applying)</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="farmerMessage">Tell us about your farm <span class="required" aria-hidden="true">*</span></label>
+                  <textarea id="farmerMessage" class="form-textarea" placeholder="A brief description of your farm, what you grow, and why you want to join EcoFoodie…" required rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                  <div class="form-checkbox-group">
+                    <label class="form-checkbox">
+                      <input type="checkbox" id="farmerGdpr" required />
+                      I agree to EcoFoodie's <a href="#" style="color:var(--green-dark);text-decoration:underline;">Farmer Terms</a> and <a href="#" style="color:var(--green-dark);text-decoration:underline;">Privacy Policy</a>. <span class="required" aria-hidden="true">*</span>
+                    </label>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary form-submit-btn">
+                  🌾 Submit Application
+                </button>
+              </form>
+            </div>
+
+          </div><!-- /contact-form-card -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ SECTION ── -->
+    <section class="faq-section section-pad" aria-labelledby="faqHeading">
+      <div class="container">
+        <span class="section-label">Quick Answers</span>
+        <h2 class="section-title" id="faqHeading">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Can't find your answer below? Send us a message using the form above.</p>
+
+        <div class="faq-list" role="list">
+
+          <div class="faq-item reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq1-ans" id="faq1-btn">
+              How do I collect my order?
+              <span class="faq-icon" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer" id="faq1-ans" role="region" aria-labelledby="faq1-btn">
+              <p>After placing an order, you'll receive a confirmation email with your collection slot and Farm Hub address. Bring your order reference (email or phone) to the Hub during the collection window. Collections are free, and there's no packaging to deal with — just bring your own bag!</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq2-ans" id="faq2-btn">
+              Is all the produce really organic?
+              <span class="faq-icon" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer" id="faq2-ans" role="region" aria-labelledby="faq2-btn">
+              <p>Yes — every farm on our platform holds a valid organic certification from a recognised body such as the Soil Association, LEAF, or Red Tractor. We verify certifications annually and conduct random farm visits. You can view each farm's certification details on their profile page.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq3-ans" id="faq3-btn">
+              How does EcoFoodie handle my personal data?
+              <span class="faq-icon" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer" id="faq3-ans" role="region" aria-labelledby="faq3-btn">
+              <p>EcoFoodie is fully GDPR compliant. We collect only the data necessary to process your orders and operate our service. We never sell your data to third parties. You have the right to access, correct, or delete your data at any time — email our data team at privacy@ecofoodie.co.uk. Full details are in our Privacy Policy.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq4-ans" id="faq4-btn">
+              Can I get a refund if I'm not happy with my produce?
+              <span class="faq-icon" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer" id="faq4-ans" role="region" aria-labelledby="faq4-btn">
+              <p>Absolutely. In line with UK Distance Selling Regulations for perishables, we offer a quality guarantee. If you receive produce that doesn't meet our standards, contact us within 48 hours with a photo and we'll issue a full refund or replacement on your next order — no questions asked.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq5-ans" id="faq5-btn">
+              How do I register as a farmer on EcoFoodie?
+              <span class="faq-icon" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer" id="faq5-ans" role="region" aria-labelledby="faq5-btn">
+              <p>Simply use the "Farmer Registration" tab in the contact form above. Our partnerships team will review your application within 2 working days. We welcome farms of all sizes — from smallholdings producing a few products to larger multi-acre operations. The first 50 orders per month are completely commission-free.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq6-ans" id="faq6-btn">
+              What areas do you currently serve?
+              <span class="faq-icon" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer" id="faq6-ans" role="region" aria-labelledby="faq6-btn">
+              <p>We currently operate Farm Hubs in Brent, Barnet, Harrow, Ealing, Hillingdon, Camden, Haringey, and a partnership hub at the Hertfordshire border. We're expanding to Hounslow and Northwood in 2025. If your area isn't listed, sign up to our newsletter to be notified when we launch near you.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── MAP SECTION ── -->
+    <section class="map-section section-pad" aria-labelledby="mapHeading">
+      <div class="container">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title" id="mapHeading">Our Head Office</h2>
+        <div class="map-embed" role="img" aria-label="Map showing EcoFoodie office location in Brent, NW London">
+          <div class="map-embed::before" aria-hidden="true"></div>
+          <!-- Map markers -->
+          <div class="map-marker" style="top:45%;left:48%;background:var(--green-dark);" aria-hidden="true"></div>
+          <div class="map-embed-card">
+            <h3>🏢 EcoFoodie HQ</h3>
+            <p>12 Harvest Lane, Brent, London NW10 4GF<br />Next to Stonebridge Park Station</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="nav-logo"><div class="logo-icon">🌿</div><span class="logo-text" style="color:var(--warm-white);">Eco<span style="color:var(--earth-light);">Foodie</span></span></a>
+          <p>Connecting North West London residents with local organic farmers since 2019.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="farmers.html">Meet the Farmers</a></li>
+            <li><a href="shop.html">Seasonal Shop</a></li>
+            <li><a href="impact.html">Impact Tracker</a></li>
+            <li><a href="contact.html">Contact & Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">GDPR Compliance</a></li>
+            <li><a href="#">Accessibility Statement</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay in the Loop</h4>
+          <p>Get weekly updates on what's in season.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" aria-label="Email" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 EcoFoodie Ltd. All rights reserved. Registered in England & Wales No. 12345678.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-banner hidden" id="cookieBanner" role="alertdialog">
+    <p>🍪 We use cookies to improve your experience. <a href="#">Cookie Policy</a>.</p>
+    <div class="cookie-actions">
+      <button id="cookieDecline" class="btn btn-outline btn-sm" style="color:white;border-color:rgba(255,255,255,0.3);">Decline</button>
+      <button id="cookieAccept" class="btn btn-primary btn-sm">Accept</button>
+    </div>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+</body>
+</html>
